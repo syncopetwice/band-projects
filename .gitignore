@@ -1,0 +1,4 @@
+*.nosync/
+**/Autosave/
+Bounces/
+.DS_Store
